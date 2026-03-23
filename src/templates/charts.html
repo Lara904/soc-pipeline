@@ -1,0 +1,66 @@
+<!-- charts : timeline par minute (gauche) + donut sévérités (droite) -->
+<div class="row-2">
+
+  <!-- timeline : barres Failed/Accepted par minute -->
+  <div class="panel">
+    <div class="panel-header">
+      <div class="panel-title">
+        <div class="panel-bar"></div>Timeline des attaques externes
+      </div>
+      <div class="panel-badge" id="tl-badge">en attente</div>
+    </div>
+    <div class="chart-wrap">
+      <canvas id="timelineChart"></canvas>
+    </div>
+  </div>
+
+  <!-- donut : répartition Critical / High / Medium -->
+  <div class="panel">
+    <div class="panel-header">
+      <div class="panel-title">
+        <div class="panel-bar"></div>Carte des sévérités
+      </div>
+      <div class="panel-badge" id="sev-badge">— alertes</div>
+    </div>
+
+    <div class="sev-donut-wrap">
+      <canvas id="sevChart"></canvas>
+      <div class="sev-center">
+        <div class="sev-center-num" id="sev-total">—</div>
+        <div class="sev-center-lbl">ALERTES</div>
+      </div>
+    </div>
+
+    <!-- barres de progression par niveau -->
+    <div class="sev-legend">
+      <div class="sev-row">
+        <div class="sev-name">
+          <div class="sev-pip" style="background:var(--critical)"></div>Critical
+        </div>
+        <div class="sev-bar-wrap">
+          <div class="sev-bar" id="bar-critical" style="background:var(--critical);width:0%"></div>
+        </div>
+        <div class="sev-cnt" id="cnt-critical">0</div>
+      </div>
+      <div class="sev-row">
+        <div class="sev-name">
+          <div class="sev-pip" style="background:var(--high)"></div>High
+        </div>
+        <div class="sev-bar-wrap">
+          <div class="sev-bar" id="bar-high" style="background:var(--high);width:0%"></div>
+        </div>
+        <div class="sev-cnt" id="cnt-high">0</div>
+      </div>
+      <div class="sev-row">
+        <div class="sev-name">
+          <div class="sev-pip" style="background:var(--medium)"></div>Medium
+        </div>
+        <div class="sev-bar-wrap">
+          <div class="sev-bar" id="bar-medium" style="background:var(--medium);width:0%"></div>
+        </div>
+        <div class="sev-cnt" id="cnt-medium">0</div>
+      </div>
+    </div>
+
+  </div>
+</div>

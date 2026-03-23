@@ -1,0 +1,32 @@
+<!-- topbar : logo, indicateur serveur, bouton run -->
+<div class="topbar">
+  <div class="topbar-left">
+    <div class="topbar-logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z"
+              fill="#2899d4" opacity=".2" stroke="#2899d4" stroke-width="1.5"/>
+        <path d="M9 12l2 2 4-4" stroke="#4fc3f7" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      SOC Pipeline
+    </div>
+    <div class="topbar-sep"></div>
+    <div class="topbar-sub">SSH Threat Detection</div>
+  </div>
+
+  <div class="topbar-right">
+    <!-- indicateur que le serveur Flask tourne -->
+    <div class="live-pill">
+      <div class="live-dot"></div>FLASK SERVER
+    </div>
+    <div class="topbar-ts" id="ts-now"></div>
+    <!-- déclenche runPipeline() défini dans dashboard.js -->
+    <button class="run-btn" id="run-btn" onclick="runPipeline()">
+      <svg id="run-icon" width="14" height="14" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="5,3 19,12 5,21"/>
+      </svg>
+      Lancer l'analyse
+    </button>
+  </div>
+</div>

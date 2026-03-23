@@ -1,0 +1,37 @@
+<!-- kpis : 5 compteurs mis à jour par updateKPIs() dans dashboard.js -->
+<div>
+  <div class="section-title">Vue d'ensemble</div>
+  <div class="kpi-row">
+
+    <div class="kpi-card" style="--kpi-c:#4fc3f7">
+      <div class="kpi-label">Événements</div>
+      <div class="kpi-value" id="kpi-events">—</div>
+      <div class="kpi-sub">auth.log analysé</div>
+    </div>
+
+    <div class="kpi-card" style="--kpi-c:var(--critical)">
+      <div class="kpi-label">Critical</div>
+      <div class="kpi-value" id="kpi-critical">—</div>
+      <div class="kpi-sub">intrusion confirmée</div>
+    </div>
+
+    <div class="kpi-card" style="--kpi-c:var(--high)">
+      <div class="kpi-label">High</div>
+      <div class="kpi-value" id="kpi-high">—</div>
+      <div class="kpi-sub">brute force / ciblage</div>
+    </div>
+
+    <div class="kpi-card" style="--kpi-c:var(--medium)">
+      <div class="kpi-label">Medium</div>
+      <div class="kpi-value" id="kpi-medium">—</div>
+      <div class="kpi-sub">anomalie z-score</div>
+    </div>
+
+    <div class="kpi-card" style="--kpi-c:var(--accent)">
+      <div class="kpi-label">IPs attaquantes</div>
+      <div class="kpi-value" id="kpi-ips">—</div>
+      <div class="kpi-sub">IPs externes uniques</div>
+    </div>
+
+  </div>
+</div>

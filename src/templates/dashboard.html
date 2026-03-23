@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SOC Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="page">
+
+  {% include "topbar.html" %}
+
+  <div class="main">
+    {% include "kpis.html" %}
+    {% include "charts.html" %}
+    {% include "table.html" %}
+  </div>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- script en bas : les éléments HTML sont déjà chargés -->
+<script src="/static/dashboard.js"></script>
+</body>
+</html>

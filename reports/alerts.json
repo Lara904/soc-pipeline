@@ -1,0 +1,118 @@
+[
+  {
+    "id": "BF-18523421910",
+    "timestamp": "2026-03-23T11:28:45.787020",
+    "severity": "HIGH",
+    "rule": "brute_force",
+    "method": "threshold",
+    "ip": "185.234.219.10",
+    "detail": "24 échecs SSH (seuil=10)",
+    "fail_count": 24
+  },
+  {
+    "id": "BF-453332156",
+    "timestamp": "2026-03-23T11:28:45.787020",
+    "severity": "HIGH",
+    "rule": "brute_force",
+    "method": "threshold",
+    "ip": "45.33.32.156",
+    "detail": "26 échecs SSH (seuil=10)",
+    "fail_count": 26
+  },
+  {
+    "id": "BF-9110856201",
+    "timestamp": "2026-03-23T11:28:45.787020",
+    "severity": "HIGH",
+    "rule": "brute_force",
+    "method": "threshold",
+    "ip": "91.108.56.201",
+    "detail": "20 échecs SSH (seuil=10)",
+    "fail_count": 20
+  },
+  {
+    "id": "INT-453332156-bob",
+    "timestamp": "2026-03-23T10:31:29",
+    "severity": "CRITICAL",
+    "rule": "external_login_success",
+    "method": "threshold",
+    "ip": "45.33.32.156",
+    "user": "bob",
+    "detail": "Connexion acceptée pour 'bob' depuis IP externe"
+  },
+  {
+    "id": "INT-9110856201-bob",
+    "timestamp": "2026-03-23T10:35:41",
+    "severity": "CRITICAL",
+    "rule": "external_login_success",
+    "method": "threshold",
+    "ip": "91.108.56.201",
+    "user": "bob",
+    "detail": "Connexion acceptée pour 'bob' depuis IP externe"
+  },
+  {
+    "id": "PRIV-18523421910-admin",
+    "timestamp": "2026-03-23T11:28:45.790020",
+    "severity": "HIGH",
+    "rule": "privileged_targeting",
+    "method": "threshold",
+    "ip": "185.234.219.10",
+    "user": "admin",
+    "detail": "5 tentatives sur le compte 'admin'",
+    "attempt_count": 5
+  },
+  {
+    "id": "PRIV-18523421910-root",
+    "timestamp": "2026-03-23T11:28:45.790020",
+    "severity": "HIGH",
+    "rule": "privileged_targeting",
+    "method": "threshold",
+    "ip": "185.234.219.10",
+    "user": "root",
+    "detail": "8 tentatives sur le compte 'root'",
+    "attempt_count": 8
+  },
+  {
+    "id": "PRIV-453332156-admin",
+    "timestamp": "2026-03-23T11:28:45.790020",
+    "severity": "HIGH",
+    "rule": "privileged_targeting",
+    "method": "threshold",
+    "ip": "45.33.32.156",
+    "user": "admin",
+    "detail": "9 tentatives sur le compte 'admin'",
+    "attempt_count": 9
+  },
+  {
+    "id": "PRIV-453332156-root",
+    "timestamp": "2026-03-23T11:28:45.790020",
+    "severity": "HIGH",
+    "rule": "privileged_targeting",
+    "method": "threshold",
+    "ip": "45.33.32.156",
+    "user": "root",
+    "detail": "3 tentatives sur le compte 'root'",
+    "attempt_count": 3
+  },
+  {
+    "id": "PRIV-9110856201-admin",
+    "timestamp": "2026-03-23T11:28:45.790020",
+    "severity": "HIGH",
+    "rule": "privileged_targeting",
+    "method": "threshold",
+    "ip": "91.108.56.201",
+    "user": "admin",
+    "detail": "6 tentatives sur le compte 'admin'",
+    "attempt_count": 6
+  },
+  {
+    "id": "PRIV-9110856201-root",
+    "timestamp": "2026-03-23T11:28:45.790020",
+    "severity": "HIGH",
+    "rule": "privileged_targeting",
+    "method": "threshold",
+    "ip": "91.108.56.201",
+    "user": "root",
+    "detail": "4 tentatives sur le compte 'root'",
+    "attempt_count": 4
+  }
+]

@@ -1,0 +1,40 @@
+<!-- table : filtres par sévérité + tableau des alertes -->
+<div class="panel">
+  <div class="panel-header">
+    <div class="panel-title">
+      <div class="panel-bar"></div>Alertes détectées
+    </div>
+    <div class="panel-badge" id="alert-count">en attente</div>
+  </div>
+
+  <!-- boutons filtre — gérés par les listeners dans dashboard.js -->
+  <div class="filter-row">
+    <button class="filter-btn active" data-sev="ALL">Tout</button>
+    <button class="filter-btn" data-sev="CRITICAL">Critical</button>
+    <button class="filter-btn" data-sev="HIGH">High</button>
+    <button class="filter-btn" data-sev="MEDIUM">Medium</button>
+  </div>
+
+  <table class="alert-table">
+    <thead>
+      <tr>
+        <th>Sévérité</th>
+        <th>ID</th>
+        <th>IP Source</th>
+        <th>Règle</th>
+        <th>Méthode</th>
+        <th>Détail</th>
+        <th>Timestamp</th>
+      </tr>
+    </thead>
+    <!-- rempli dynamiquement par renderTable() dans dashboard.js -->
+    <tbody id="alert-tbody">
+      <tr><td colspan="7">
+        <div class="empty-state">
+          <div class="icon">⚡</div>
+          Clique sur <strong>Lancer l'analyse</strong> pour démarrer le pipeline
+        </div>
+      </td></tr>
+    </tbody>
+  </table>
+</div>
